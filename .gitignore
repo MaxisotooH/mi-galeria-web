@@ -1,0 +1,7 @@
+# Archivos temporales y editor
+.DS_Store
+Thumbs.db
+.vscode/
+.env
+node_modules/
+npm-debug.log
