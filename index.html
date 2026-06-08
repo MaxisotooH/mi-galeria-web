@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi galería - Países</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <h1>Mi galería de países</h1>
+      <div class="controls">
+        <label for="buscar">Buscar países</label>
+        <input id="buscar" type="search" placeholder="Filtrar por nombre..." aria-label="Buscar países">
+        <button id="cargar">Cargar datos</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      <section id="galeria" aria-live="polite"></section>
+      <div id="mensaje" role="status" aria-atomic="true"></div>
+    </div>
+  </main>
+  <footer>
+    <div class="container"><p>Hecho por mí · API: RestCountries</p></div>
+  </footer>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
